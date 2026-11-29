@@ -23,9 +23,9 @@
 // Author: 채은재
 // Date: 2026-11-06
 
-#include "avl_set.h"
+#include "include/avl_set.h"
 
-#include "node.h"
+#include "include/node.h"
 
 int AVLSet::Find(int key) const {
   Node* node = tree_.FindNode(key);
