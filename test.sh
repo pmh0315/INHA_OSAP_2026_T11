@@ -1,12 +1,14 @@
 #!/bin/bash
 
-g++ -Wall -O2 -std=c++14 -I. -o main src/*.cc
+echo -e "최신 코드 자동 병합 실행(bundle.sh)"
+./bundle.sh
+g++ -Wall -O2 -std=c++14 -DONLINE_JUDGE -DDOMJUDGE -o main src/submit.cc
 
 if [ $? -ne 0 ]; then
   echo -e "컴파일 실패"
   exit 1
 fi
-echo -e "컴파일 성공\n"
+echo -e "\n컴파일 성공\n"
 
 mkdir -p test
 
