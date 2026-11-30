@@ -27,9 +27,9 @@ echo "테스트 케이스 실행 및 diff 검사 (총 ${TOTAL}개)"
 echo "-----------------------------------------------"
 
 for PREFIX in "${TEST_PREFIXES[@]}"; do
-  IN="${PREFIX}.in"
-  ANS="${PREFIX}.out"
-  OUT="${PREFIX}.out"
+  IN="sample/${PREFIX}.in"
+  ANS="sample/${PREFIX}.out"
+  OUT="test/${PREFIX}.out"
 
   if [ ! -f "$IN" ] || [ ! -f "$ANS" ]; then
     echo -e "파일을 찾을 수 없습니다."
